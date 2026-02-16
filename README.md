@@ -24,11 +24,11 @@ Full stack developer with 20+ years of experience, currently deep into Web3 and 
 
 **Backend:** Node.js, Fastify, Express, .NET
 
-**Blockchain:** Ethereum, Polygon, Hardhat, The Graph
+**Blockchain:** Ethereum, EVM Networks, Hardhat, The Graph
 
-**Data:** PostgreSQL, MongoDB, Redis
+**Data:** MySQL, PostgreSQL, Redis, MongoDB
 
-**Infra:** AWS, Azure, Digital Ocean, Heroku, Nginx
+**Infra:** AWS, Supabase, Digital Ocean, Heroku, Netlify, Railway, Nginx, Apache
 
 ## Links
 
