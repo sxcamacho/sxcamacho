@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey, I'm Sebastian
 
-<!--
-**sxcamacho/sxcamacho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer with 20+ years of experience, currently deep into Web3 and AI-powered development workflows. Based in Montevideo, Uruguay.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[424pass.com](https://424pass.com)** — Technical Co-founder of a World Cup 2026 ticketing platform. Built the entire stack from scratch: customer-facing UI, backend services, payments (Stripe), and operational backoffice. `Next.js` `Fastify` `Drizzle` `Stripe` `Supabase`
+
+**AI-assisted development** — Exploring multi-agent workflows with Claude Code, directing sub-agents across frontend, backend, and UI/UX roles using a structured Explore, Plan, Code, Commit methodology.
+
+## Notable work
+
+**The Sandbox Game** — Led the migration of NFT minting from Ethereum to Polygon, cutting gas costs by ~99%. Integrated marketplace contracts and smart contracts for minting, cashback, and giveaways. `Solidity` `Node.js` `Vue.js` `The Graph`
+
+**NFT Trading Bots** — Co-founded an automated trading and analytics platform for play-to-earn NFTs. Designed sniper bots monitoring marketplaces and mempool for mispriced assets. $500K+ revenue in under a year. `React` `Solidity` `PostgreSQL` `Redis`
+
+**Aevia** — Full-stack Web3 project spanning smart contracts, API, and frontend. [Smart Contracts](https://github.com/sxcamacho/aevia-smart-contracts) | [API](https://github.com/sxcamacho/aevia-api) | [Frontend](https://github.com/sxcamacho/aevia-frontend-core) `Solidity` `Python` `TypeScript`
+
+## Tech I work with
+
+**Languages:** TypeScript, JavaScript, Python, Solidity, C#, PHP, Ruby
+
+**Frontend:** React, Next.js, Vue.js, Angular, HTML/CSS
+
+**Backend:** Node.js, Fastify, Express, .NET
+
+**Blockchain:** Ethereum, Polygon, Hardhat, The Graph
+
+**Data:** PostgreSQL, MongoDB, Redis
+
+**Infra:** AWS, Azure, Digital Ocean, Heroku, Nginx
+
+## Links
+
+[sebastiancamacho.com](https://sebastiancamacho.com) | [LinkedIn](https://linkedin.com/in/sebastiancamacho) | [X/Twitter](https://x.com/sxcamacho)
