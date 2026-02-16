@@ -14,8 +14,6 @@ Full stack developer with 20+ years of experience, currently deep into Web3 and 
 
 **NFT Trading Bots** — Co-founded an automated trading and analytics platform for play-to-earn NFTs. Designed sniper bots monitoring marketplaces and mempool for mispriced assets. $500K+ revenue in under a year. `React` `Solidity` `PostgreSQL` `Redis`
 
-**Aevia** — Full-stack Web3 project spanning smart contracts, API, and frontend. [Smart Contracts](https://github.com/sxcamacho/aevia-smart-contracts) | [API](https://github.com/sxcamacho/aevia-api) | [Frontend](https://github.com/sxcamacho/aevia-frontend-core) `Solidity` `Python` `TypeScript`
-
 ## Tech I work with
 
 **Languages:** TypeScript, JavaScript, Python, Solidity, C#, PHP, Ruby
